@@ -202,7 +202,7 @@ msgstr ""
 "ลงในโฟลเดอร์ที่เลือก"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_คัดลอก"
 
 #: thunar/thunar-action-manager.c:358

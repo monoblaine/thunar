@@ -209,7 +209,7 @@ msgstr ""
 "αποκοπή ή αντιγραφή στον επιλεγμένο φάκελο"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "Α_ντιγραφή"
 
 #: thunar/thunar-action-manager.c:358

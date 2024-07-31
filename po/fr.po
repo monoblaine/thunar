@@ -216,7 +216,7 @@ msgstr ""
 "Couper ou Copier dans le dossier sélectionné"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Copier"
 
 #: thunar/thunar-action-manager.c:358

@@ -209,7 +209,7 @@ msgstr ""
 "gekozen, naar de geselecteerde map"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Kopiëren"
 
 #: thunar/thunar-action-manager.c:358

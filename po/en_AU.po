@@ -202,8 +202,8 @@ msgstr ""
 "selected folder"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
-msgstr "_Copy"
+msgid "Co_py"
+msgstr "Co_py"
 
 #: thunar/thunar-action-manager.c:358
 msgid "Cu_t"

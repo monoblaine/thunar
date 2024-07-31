@@ -210,7 +210,7 @@ msgstr ""
 "përmes urdhri Prije ose Kopjoje"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Kopjoje"
 
 #: thunar/thunar-action-manager.c:358

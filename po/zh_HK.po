@@ -198,7 +198,7 @@ msgid ""
 msgstr "將之前剪下或複製的檔案移動或複製至目前所選的資料夾"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "複製(_C)"
 
 #: thunar/thunar-action-manager.c:358

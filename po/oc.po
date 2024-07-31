@@ -211,7 +211,7 @@ msgstr ""
 "Talhar o Copiar dins lo dorsièr seleccionat"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Copiar"
 
 #: thunar/thunar-action-manager.c:358

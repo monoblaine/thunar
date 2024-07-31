@@ -208,7 +208,7 @@ msgstr ""
 "kommando, til den valgte mappe"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "Ko_piér"
 
 #: thunar/thunar-action-manager.c:358

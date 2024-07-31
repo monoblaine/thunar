@@ -210,7 +210,7 @@ msgstr ""
 "másolása a kijelölt mappába"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Másolás"
 
 #: thunar/thunar-action-manager.c:358

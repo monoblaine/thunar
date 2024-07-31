@@ -217,7 +217,7 @@ msgid ""
 msgstr "انقل أو انسخ الملفات المختارة سابقا بأمر قص أو انسخ إلى المجلد المحدد"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_نسخ"
 
 #: thunar/thunar-action-manager.c:358

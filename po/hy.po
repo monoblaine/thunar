@@ -204,7 +204,7 @@ msgstr ""
 " ընտրված պանակ"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Պատճենել"
 
 #: thunar/thunar-action-manager.c:358

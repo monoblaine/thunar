@@ -215,7 +215,7 @@ msgstr ""
 "„Skopiuj” do zaznaczonego katalogu"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "S_kopiuj"
 
 #: thunar/thunar-action-manager.c:358

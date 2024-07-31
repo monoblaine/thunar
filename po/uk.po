@@ -196,7 +196,7 @@ msgstr ""
 "командою Вирізати чи Копіювати у вибрану теку"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Копіювати"
 
 #: thunar/thunar-action-manager.c:358

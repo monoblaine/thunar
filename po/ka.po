@@ -208,7 +208,7 @@ msgstr ""
 "ან კოპირება არჩეულ საქაღალდეში"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "ასლი"
 
 #: thunar/thunar-action-manager.c:358

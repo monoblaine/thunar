@@ -192,7 +192,7 @@ msgid ""
 msgstr ""
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "నకలుతీయి (_C)"
 
 #: thunar/thunar-action-manager.c:358

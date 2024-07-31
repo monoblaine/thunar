@@ -196,7 +196,7 @@ msgstr ""
 "naredbama Izreži ili Kopiraj"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Kopiraj"
 
 #: thunar/thunar-action-manager.c:358

@@ -198,7 +198,7 @@ msgid ""
 msgstr "先に \"切り取り\" または \"コピー\" で選択されたファイルを選択したフォルダーに \"移動\" または \"コピー\" します。"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "コピー(_C)"
 
 #: thunar/thunar-action-manager.c:358

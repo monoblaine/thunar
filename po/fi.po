@@ -207,7 +207,7 @@ msgstr ""
 "valittuun kansioon."
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Kopioi"
 
 #: thunar/thunar-action-manager.c:358

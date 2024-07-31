@@ -205,7 +205,7 @@ msgstr ""
 "Kopiu al selektita dosierujo"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Kopiu"
 
 #: thunar/thunar-action-manager.c:358

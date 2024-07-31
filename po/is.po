@@ -204,7 +204,7 @@ msgstr ""
 " skipun, í valda möppu"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Afrita"
 
 #: thunar/thunar-action-manager.c:358

@@ -189,7 +189,7 @@ msgid ""
 msgstr ""
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "ਨਕਲ(_C)"
 
 #: thunar/thunar-action-manager.c:358

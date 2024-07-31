@@ -188,7 +188,7 @@ msgid ""
 msgstr "كەس ياكى كۆچۈر بۇيرۇقلىرى ئارقىلىق تاللانغان ھۆججەتلەرنى تاللانغان مۇندەرىجىگە يۆتكەيدۇ ياكى كۆچۈرىدۇ"
 
 #: thunar/thunar-action-manager.c:303
-msgid "_Copy"
+msgid "Co_py"
 msgstr "كۆچۈر(_C)"
 
 #: thunar/thunar-action-manager.c:305

@@ -216,7 +216,7 @@ msgstr ""
 "Zkopírovat do vybrané složky"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Kopírovat"
 
 #: thunar/thunar-action-manager.c:358

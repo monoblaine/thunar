@@ -205,7 +205,7 @@ msgstr ""
 "thư mục đã chọn"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "Sao _chép"
 
 #: thunar/thunar-action-manager.c:358

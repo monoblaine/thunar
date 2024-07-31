@@ -213,7 +213,7 @@ msgstr ""
 " ou Copiar para a pasta selecionada"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Copiar"
 
 #: thunar/thunar-action-manager.c:358

@@ -205,7 +205,7 @@ msgstr ""
 "হবে"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "অনুলিপি (_C)"
 
 #: thunar/thunar-action-manager.c:358

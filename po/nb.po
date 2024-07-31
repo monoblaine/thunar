@@ -205,7 +205,7 @@ msgstr ""
 "valgt mappe"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "Ko_pier"
 
 #: thunar/thunar-action-manager.c:358

@@ -207,7 +207,7 @@ msgstr ""
 "Salin ke folder terpilih"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Salin"
 
 #: thunar/thunar-action-manager.c:358

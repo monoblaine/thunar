@@ -212,7 +212,7 @@ msgstr ""
 "gewählten Ordner verschieben oder kopieren"
 
 #: thunar/thunar-action-manager.c:356
-msgid "_Copy"
+msgid "Co_py"
 msgstr "_Kopieren"
 
 #: thunar/thunar-action-manager.c:358
